@@ -1,0 +1,181 @@
+.details{
+    position: relative;
+    height: auto;     
+}
+.banner{
+     width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.banner img {
+    width: 100%;
+      mask-image: linear-gradient(to right, transparent, black 75%);
+    -webkit-mask-image: linear-gradient(to right , transparent, black 75%);
+    padding-left: 6%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+.movie-name {
+   position: absolute;
+    top: 68%;
+    left: 121px;    
+   color: white;
+    
+}
+.movie-name p {
+  margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+}
+.vote-avg {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    background: black;
+     display: inline-flex;  /*content width mathram*/
+    
+}
+.vote-avg p {
+    font-size: 18px;
+}
+.movie-btns {
+    display: flex;
+    gap: 15px;
+    padding-top: 15px;
+}
+.movie-btns .btn img {
+    width: 25px;
+
+}
+.movie-btns .btn {
+    border: 0;
+    outline: 0;
+    padding: 8px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.movie-btns .btn.dark-btn {
+    color: #fff;
+    background: #6d6d6eb3;
+}
+.movie-btns .btn.red-btn {
+    color: red;
+}
+.movie-btns .btn:hover {
+    background: #8c8888;
+    color: black;
+}
+.movie-btns .btn.red-btn:hover {
+    background: red;
+    color: white;
+}
+.movie-btns .btn.dark-btn:hover {
+    background: #333;
+    color: white;
+}
+.movie-info {
+    padding-top: 104px;
+    cursor: pointer;
+}
+.overview p {
+    font-size: 17px;
+}
+.overview span{
+    font-weight: 10px;
+    color: #a99292;
+    padding-bottom: 10px;
+}
+.release-date {
+    padding-top: 31px;
+}
+.release-date p {
+       font-size: 12px;
+       font-style: italic;
+}
+/* Responsive adjustments - add at the bottom only */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .movie-name {
+        top: 55% !important;
+        left: 10% !important;
+    }
+
+    .movie-name p {
+        font-size: 22px !important;
+    }
+
+    .movie-btns {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .movie-btns .btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .vote-avg p {
+        font-size: 14px;
+    }
+
+    .movie-info {
+        padding-top: 80px;
+    }
+
+    .overview p {
+        font-size: 15px;
+    }
+
+    .release-date p {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .movie-name {
+        top: 50% !important;
+        left: 5% !important;
+    }
+
+    .movie-name p {
+        font-size: 18px !important;
+    }
+
+    .movie-btns {
+        flex-direction: column; /* stack buttons */
+        gap: 10px;
+        width: 100%; /* take full width */
+    }
+
+    .movie-btns .btn {
+        width: 100%; /* full width buttons */
+        justify-content: center; /* center content */
+        font-size: 13px;
+        padding: 8px 0;
+    }
+
+    /* make Play button smaller but not full width if needed */
+    .movie-btns .btn:first-child {
+        width: auto; /* only Play button keeps normal width */
+        padding: 8px 20px;
+    }
+
+    .overview p {
+        font-size: 14px;
+    }
+
+    .release-date p {
+        font-size: 10px;
+    }
+}
+
+
+

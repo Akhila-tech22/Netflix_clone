@@ -1,0 +1,87 @@
+.mylist{
+    position: relative;
+    height: auto;
+}
+.content{
+    padding: 6%;
+    padding-top: 138px;
+}
+.label{
+    width: 100%;
+    padding-bottom: 32px;
+}
+.label span {
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.count p {
+    padding-bottom: 20px;
+}
+.list-body{
+      display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+    
+}
+.list-card {
+  position: relative;   /* REQUIRED for close icon */
+  width: 17%;
+}
+
+/* Movie image */
+.main_img {
+  width: 100%;
+  height: 216px;
+  object-fit: cover;    /* SAME size for all images */
+  border-radius: 10px;
+}
+
+.close_icon {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  background: rgba(0,0,0,0.6);
+  padding: 4px;
+  border-radius: 50%;
+}
+
+/* Existing styles remain unchanged */
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .list-card {
+    width: 22%; /* 4 cards per row instead of 5 */
+  }
+}
+
+@media (max-width: 768px) {
+  .list-card {
+    width: 30%; /* 3 cards per row */
+  }
+}
+
+@media (max-width: 480px) {
+  .list-card {
+    width: 100%; /* single card per row */
+  }
+
+  .main_img {
+    height: auto; /* let image adapt */
+  }
+
+  .content {
+    padding: 5%;
+    padding-top: 120px;
+  }
+
+  .label span {
+    font-size: 28px;
+  }
+
+  .count p {
+    font-size: 14px;
+  }
+}
